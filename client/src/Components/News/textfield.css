@@ -1,0 +1,24 @@
+.label{
+   font-size: .7rem;
+ }
+ 
+ input.form-control,iput.form-control:focus{
+   background-color: #F0F0FF;
+ }
+ 
+ .error {
+   position: absolute;
+   color: red;
+   font-size: .7rem;
+ }
+ 
+ .box1{
+   width: 75vw;
+}
+@media screen and (min-width:546px) {
+
+.box1{
+  width:40vw;
+} 
+}
+

@@ -1,0 +1,40 @@
+.innerbox{
+
+   border: 1px solid black;
+   width:1000px;
+   height: auto;
+   margin: 80px auto;
+
+}
+
+.innerbox img{
+   width: 600px;
+   height: 100%;
+}
+
+.innerbox div{
+   width: 398px;
+}
+
+@media screen and (max-width:990px) {
+   .innerbox{
+      width: 60%;
+   }
+      .innerbox img{
+         width: 100%;
+      }
+      .innerbox div{
+         width: 100%;
+      }
+}
+@media screen and (max-width:587px) {
+   .innerbox{
+      width: 95%;
+   }
+      .innerbox img{
+         width: 100%;
+      }
+      .innerbox div{
+         width: 100%;
+      }
+}

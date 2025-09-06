@@ -1,0 +1,22 @@
+
+.ourimages{
+    text-align: end;
+}   
+
+/* .Nav_menu{
+    margin:0px 20%;
+} */
+@media screen and (max-width:992px) {
+    .ourimages{
+        text-align: center;
+    }   
+    .Nav_menu{
+        padding: 0px 0px !important; 
+    }
+}
+
+
+.cust-active{
+    border-bottom: 2px solid #1d2a57;
+    color: #1d2a57 !important;
+}

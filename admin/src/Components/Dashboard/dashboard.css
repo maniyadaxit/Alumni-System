@@ -1,0 +1,23 @@
+.dashboard:hover{
+   box-shadow: 5px 1px 14px 3px gray;
+}
+.dashboard{
+   /* box-shadow: 5px 1px 14px 3px gray; */
+   width: 350px;
+   /* min-width: 22% !important; */
+  
+   /* height: ; */
+}
+
+@media screen and (max-width:736px) {
+   .dashboard{
+      width: 100%;
+      max-width: 18rem;
+   }
+}
+@media screen and (max-width:350px) {
+   .dashboard{
+      width: 100%;
+      max-width: 99%;
+   }
+}

@@ -1,0 +1,141 @@
+.image1 {
+  background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)),
+    url("./Image/1.jpg");
+}
+.image2 {
+  background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)),
+    url("./Image/2.jpg");
+}
+.image3 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)),
+    url("./Image/3.jpg");
+}
+
+.mainBox {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100vw;
+  height: 70vh;
+}
+.normalbox{
+  color: #1d2a57;
+}
+.textBox {
+  text-align: center;
+  position: relative;
+  top: 30%;
+}
+.colorblue{
+  color:#1d2a57;
+}
+.colorh1 {
+  color: #ffc107;
+}
+.colorp {
+  color: rgba(255, 255, 255, 0.856);
+}
+
+@media screen and (max-width: 555px) {
+  .mainBox {
+    height: 40vh;
+  }
+  .textBox {
+    text-align: center;
+    position: relative;
+    top: 25%;
+  }
+}
+
+.allevents {
+  border: 2px solid #1d2a57;
+  width: 70vw;
+  height: fit-content;
+  margin: auto;
+  background-color: #ffc107;
+  position: relative;
+  top: -55px;
+}
+
+.eventImages {
+  width: 20vw;
+  height: 30vh;
+  border: 2px solid white;
+  display: inline-block;
+  margin: 0px 15px;
+  border-radius: 10px;
+  box-shadow:4px 2px 10px 2px #1d2a5786;
+}
+.normalbox {
+  width: 50%;
+  margin: 0px 0px 0px 10px;
+  display: inline-block;
+}
+
+@media screen and (max-width: 840px) and (min-width:594px) {
+  .allevents {
+    background-color: #ffc107;
+    position: static;
+    width: 100%;
+  }
+  .normalbox {
+    display: inline-block;
+    text-align: center;
+
+  }
+}
+@media screen and (max-width: 595px) {
+  .allevents {
+    background-color: #ffc107;
+      position: static;
+      width: 100%;
+      height: auto;
+  }
+  .eventImages{
+    border: 2px solid #1d2a57 ;
+    display: block;
+    margin: auto;
+    width: 55vw;
+    height: 25vh;
+  }
+  .normalbox {
+    display: block;
+    width: 90%;
+    text-align: center;
+    margin: auto;
+    color: #1d2a57;
+  }
+}
+
+.innerBox:hover{
+  cursor: pointer;
+  border-radius: 100%;
+  box-shadow: 3px 1px 10px 1px #1d2a57;
+  /* width:106px; */
+}
+
+.respon{
+  border: 1px solid;
+  padding: 15px 17px;
+  border-radius: 15px;
+  background-color: #80808033;
+  transition: 0.5s;
+}
+
+.respon:hover{
+  box-shadow: 5px 0px 12px 1px grey;
+}
+.respon:hover h5{
+  color:rgb(55, 99, 194)
+}
+
+.counter{
+  border: 2px solid;
+  margin: 15px 0px;
+  background-color: #1d2a57;
+  color: white;
+  height: 39vh;
+}
+
+.carousel-indicators{
+  visibility: hidden;
+}

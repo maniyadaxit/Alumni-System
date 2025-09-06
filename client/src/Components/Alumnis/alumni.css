@@ -1,0 +1,4 @@
+.cardhover:hover{
+box-shadow: 1px 1px 18px 3px #bab4b4;
+transition: all 0.3s;
+}

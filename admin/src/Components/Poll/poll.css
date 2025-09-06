@@ -1,0 +1,27 @@
+.Choice{
+   list-style-type: none;
+   border: 2px solid #bbd9ef;
+   padding: 15px 4px 0px 4px;
+   border-radius: 14px;
+   
+}
+
+.Choice:hover{
+   box-shadow: 1px 1px 10px 1px lightblue;
+}
+
+.ChoiceBox{
+   padding: 0;
+   margin: 0;
+}
+
+.mainChoicediv{
+   width:25rem
+}
+
+@media screen and (max-width:456px) {
+   
+.mainChoicediv{
+   width:15rem
+}
+}

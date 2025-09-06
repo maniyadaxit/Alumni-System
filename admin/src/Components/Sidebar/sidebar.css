@@ -1,0 +1,24 @@
+.onhover{
+   background-color: rgba(189, 236, 255, 0.925) ;
+   color: rgb(61, 53, 53);
+   /* border-bottom:1px solid black;   */
+   transition: all 0.5s;
+
+}
+.hovers:hover{
+   background-color: rgba(189, 236, 255, 0.925) ;
+   color: rgb(61, 53, 53);
+   /* border-bottom:1px solid black;   */
+   transition: all 0.5s;
+
+}
+
+.adminimg{
+   height: 115px;
+    width: 121px;
+    margin: 19px 12px 0px 0px;
+}
+
+Main{
+   padding:40px 0px !important; 
+}

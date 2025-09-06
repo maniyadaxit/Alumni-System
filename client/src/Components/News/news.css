@@ -1,0 +1,90 @@
+.newsbox{
+   background-image: linear-gradient(rgba(0, 0, 0, 0.336),rgba(0, 0, 0, 0.322)),url("tajmahal.jpg");
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   width: 100%;
+   height: auto;
+}
+.Add_News{
+   padding: 40px 0px;
+   background-color: #1d2a57bd;
+   color: #e9e4f5f1;
+   height: auto;
+}
+
+
+@media  screen and (max-width:614px) {
+   .newsbox{
+      background-image: linear-gradient(rgba(0, 0, 0, 0.336),rgba(0, 0, 0, 0.322)),url("tajmahalforphone.jpg");
+   background-size:100vw 100vh;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   /* width: 100%; */
+   /* height: 100vh; */
+   }
+}
+
+
+.Click
+{
+   color:#ffc107;
+   border-radius: 100%;
+   box-shadow: 2px 0px 10px 1px black;
+}
+
+.text_field
+{
+   background-color: rgba(255, 255, 255, 0);
+   border: 0px;
+   width: 75%;
+   height: 60px;
+   font-size: 18px;
+   color: white;
+   outline: none;
+   border-bottom: 1px solid white;
+   padding: 0px 20px;
+}
+
+
+.text_field::placeholder{
+   color:rgba(255, 255, 255, 0.658);
+}
+
+.title{
+   display: inline-block;
+   padding: 0;
+   margin: 0;
+  text-align: left;
+  width: 75%;
+  color: rgba(255, 255, 255, 0.658);
+  margin: center;
+  position: relative;
+    left: 16px;
+    bottom: 0px;
+    top: 13px;
+}
+
+.newserror
+{
+   display: block;
+   margin: auto;
+   width: 75%;
+   font-size: 0.7rem;
+   text-align: left;
+   color: #ffc107;
+}
+
+.newsimage{
+   width: 90%;
+   position: relative;
+   top: -20%;
+   box-shadow: 3px 3px 13px 3px grey;
+   border-radius: 14px;
+ }
+ .newschannel{
+   z-index: 10;
+   width: 98%;
+   margin: auto;
+   /* box-shadow: 1px 0px 10px 1px gray; */
+ }

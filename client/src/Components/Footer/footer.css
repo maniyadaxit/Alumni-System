@@ -1,0 +1,37 @@
+.bg-blue{
+    background-color: #1d2a57;
+    color: #ffc107;
+}
+.alertfooter{
+    background-color: #ffc107;
+    height: 40px;
+}
+.color_blue{
+    color:#1d2a57;
+}
+.color_orange{
+    color:#ffc107;
+}
+.color_white{
+    color: white;
+}
+.social_icon:hover{
+    cursor: pointer;
+    font-size: 23px;
+    color: #ffc107;
+}
+
+.contactUs:hover {
+    cursor: pointer;
+    color: #ffc107;
+}
+.contactUs:hover a{
+    color: #ffc107;
+}
+
+
+/* .footer{
+    position: s;
+    bottom: 0px;
+    width: 100%;
+} */

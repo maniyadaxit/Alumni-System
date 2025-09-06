@@ -1,0 +1,90 @@
+.year {
+  position: absolute;
+  top: -49px;
+  right: 29px;
+  font-size: 74px;
+  text-shadow: 35px 7px 4px 2px gray 0px 7px 6px 2px gray;
+  text-shadow: 4px 6px 13px grey;
+  color: white;
+}
+.aboutimage {
+  width: 38vw;
+  height: 43vh;
+}
+
+@media screen and (max-width: 764px) {
+  .aboutimage {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.commite {
+  width: 300px;
+  height: 300px;
+  box-sizing: border-box;
+  /* border: 2px solid black; */
+}
+.commiteimg img {
+  width: 100px;
+  height: auto;
+  border-radius: 9px;
+  border: 5px solid white;
+  transition: 0.4s;
+  /* box-shadow: 1px 1px 19px 3px lightgray; */
+}
+
+.commiteimg img:hover {
+  /* width: 100px;
+  height: auto;
+  border-radius: 9px;
+  border: 5px solid white; */
+  box-shadow: 1px 1px 19px 3px lightgray;
+}
+
+.commitename {
+  background-color: #ffc107;
+  width: 75%;
+  margin: 0px auto;
+  position: relative;
+  top: -27px;
+}
+
+.label {
+  font-size: 0.7rem;
+}
+
+input.form-control,
+iput.form-control:focus {
+  background-color: #f0f0ff;
+}
+
+.error {
+  position: absolute;
+  color: red;
+  font-size: 0.7rem;
+}
+
+.speech {
+  position: relative;
+  width: 45%;
+  text-align: justify;
+  /* border: 1px solid black; */
+  padding: 2%;
+  color: #554c70;
+  border-radius: 0px 28px 28px 28px;
+  background-color: #f7ea8eb8;
+  transition: all 0.4s;
+}
+
+.speech:hover {
+  box-shadow: 1px 1px 6px 1px grey;
+}
+.aboutImg {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  border-radius: 100px;
+  top: -23px;
+  left: -16px;
+}

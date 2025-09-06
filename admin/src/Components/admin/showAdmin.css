@@ -1,0 +1,40 @@
+.mainDiv {
+
+   /* border:2px solid black; */
+   width:100%;
+
+}
+
+.boxdiv{
+   border: 2px solid rgba(146, 146, 146, 0.507);
+   border-radius: 15px  ;
+   background-color: #ebeff4;
+   width:50%;
+   padding-right: 15px;
+   padding-left: 15px;
+
+}
+.boxdiv div img{
+   width: 80%;
+   border: 3px solid white;
+   margin-top: 6px;
+   box-shadow: -1px 0px 5px 2px grey;
+   border-radius: 11px;
+}
+@media screen and (max-Width:950px) {
+      .boxdiv{
+         width:70%
+      }
+}
+@media screen and (max-Width:500px) {
+      .boxdiv{
+         width:95%
+      }
+}
+
+.detailField{
+   color: rgb(71, 70, 104);
+}
+.detail{
+   color: rgb(126, 126, 126);
+}

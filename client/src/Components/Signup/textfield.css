@@ -1,0 +1,42 @@
+.label{
+  font-size: .7rem;
+}
+
+input.form-control,iput.form-control:focus{
+  background-color: #F0F0FF;
+}
+
+.error {
+  position: absolute;
+  color: red;
+  font-size: .7rem;
+}
+  .box1{
+     width: 75vw;
+  }
+@media screen and (min-width:1000px) {
+ 
+  .box1{
+    width:45vw;
+  } 
+}
+.box2
+{
+  position:relative;
+  animation-name: signupiconanimate;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-direction: alternate;
+}
+@keyframes signupiconanimate{
+  from{right: 0px;left:25px;}
+  to{right: 45px;left:0px;}
+}
+@media screen and (max-width:546px) {
+  
+  .box2 img{
+    width: 80vw;
+  }
+}
+
